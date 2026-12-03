@@ -33,11 +33,15 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/adminhuan/mp-test.git"
   },
   "files": [
     "scripts/",
     "references/",
     "SKILL.md"
-  ]
+  ],
+  "homepage": "https://github.com/adminhuan/mp-test#readme",
+  "bugs": {
+    "url": "https://github.com/adminhuan/mp-test/issues"
+  }
 }
