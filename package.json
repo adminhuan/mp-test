@@ -1,0 +1,43 @@
+{
+  "name": "mp-test-cli",
+  "version": "2.2.0",
+  "type": "module",
+  "bin": {
+    "mp": "scripts/mp.mjs",
+    "mp-test": "scripts/mp-test.cjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "json5": "2.2.3",
+    "miniprogram-automator": "0.12.1"
+  },
+  "overrides": {
+    "jpeg-js": "0.4.4",
+    "minimist": "0.2.4",
+    "phin": "3.7.1"
+  },
+  "description": "WeChat Mini Program testing and diagnostics CLI built on WeChat DevTools.",
+  "license": "MIT",
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "wechatide",
+    "automation",
+    "testing",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    "scripts/",
+    "references/",
+    "SKILL.md"
+  ]
+}

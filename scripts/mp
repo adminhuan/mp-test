@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# mp - 微信小程序测试 CLI
+# 用法: mp <command> [args...]
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+NODE_SCRIPT="$SCRIPT_DIR/mp.mjs"
+
+exec node "$NODE_SCRIPT" "$@"

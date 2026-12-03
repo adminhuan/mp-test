@@ -1,0 +1,23 @@
+{
+  "tools": [
+    { "id": "project_list", "inputSchema": {} },
+    {
+      "id": "project_import",
+      "inputSchema": { "project": { "type": "string", "required": true } }
+    },
+    {
+      "id": "compile_wxml",
+      "inputSchema": {
+        "project": { "type": "string", "required": true },
+        "filePath": { "type": "string", "required": true }
+      }
+    },
+    {
+      "id": "compile_wxss",
+      "inputSchema": {
+        "project": { "type": "string", "required": true },
+        "filePath": { "type": "string", "required": true }
+      }
+    }
+  ]
+}
